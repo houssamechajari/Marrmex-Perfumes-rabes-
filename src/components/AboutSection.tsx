@@ -69,10 +69,10 @@ export const AboutSection: React.FC = () => {
             {/* Mandatory Exact Body Copy */}
             <div className="space-y-4 text-sm sm:text-base text-[#cbd5e1] leading-relaxed mb-8">
               <p>
-                Somos una tienda mexicana especializada en perfumes árabes originales <strong className="text-white">Al Rehab</strong>, ofreciendo fragancias en presentación concentrada roll-on de <strong className="text-[#fceda7]">6 ml</strong> para quienes buscan descubrir diferentes aromas exquisitos y llevarlos fácilmente a cualquier lugar.
+                Somos Una Tienda árabe De Perfumes originales en México <strong className="text-white">Al Rehab</strong>, ofreciendo fragancias en presentación concentrada roll-on de <strong className="text-[#fceda7]">6 ml</strong> para quienes buscan descubrir diferentes aromas exquisitos y llevarlos fácilmente a cualquier lugar.
               </p>
               <p>
-                Despachamos cada pedido desde nuestra bodega en <strong className="text-white">Huajuapan de León, Oaxaca</strong>, con envíos rápidos, protegidos y seguros a todo México.
+                Envíos rápidos, protegidos y seguros a todo México.
               </p>
             </div>
 
