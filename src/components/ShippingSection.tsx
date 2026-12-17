@@ -73,7 +73,7 @@ export const ShippingSection: React.FC = () => {
             <ul className="text-xs text-gray-300 space-y-1.5 pt-3 border-t border-[#1b261e]">
               <li className="flex items-center gap-2">
                 <CheckCircle className="w-3.5 h-3.5 text-[#d4af37]" />
-                <span>Envíos rápidos a Puebla, Oaxaca y Huajuapan de León</span>
+                <span>Envíos rápidos a Huajuapan de León, Oaxaca y Puebla</span>
               </li>
               <li className="flex items-center gap-2">
                 <CheckCircle className="w-3.5 h-3.5 text-[#d4af37]" />

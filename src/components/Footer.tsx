@@ -38,7 +38,7 @@ export const Footer: React.FC = () => {
               </div>
 
               <p className="text-xs text-[#cbd5e1] leading-relaxed">
-                Perfumes Árabes Originales En Oaxaca México, Perfumes Árabes En Huajuapan De León.
+                Perfumes Árabes En Huajuapan De León, Perfumes Árabes Originales En Oaxaca México.
               </p>
 
               <div className="pt-2 flex flex-wrap gap-2.5">

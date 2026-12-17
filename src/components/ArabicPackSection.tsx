@@ -80,7 +80,7 @@ export const ArabicPackSection: React.FC = () => {
       description: `Pack Experiencia Árabe: 1. ${product1.name}, 2. ${product2.name}, 3. ${product3.name}. Concentrado roll-on 6 ml c/u. Ahorro de $${ARABIC_PACK_CONFIG.savings} MXN.`,
       topNotes: ['3 Perfumes concentrados originales', 'Roll-on 6 ml con balín de acero'],
       heartNotes: packFragrancesNames,
-      baseNotes: ['Fijación prolongada 8 a 14 hrs', 'Fórmula en aceite puro sin alcohol'],
+      baseNotes: ['Fórmula en aceite puro Perfume Con Larga Duración'],
       image: product1.image,
       popular: true,
       isPack: true,
@@ -148,7 +148,7 @@ export const ArabicPackSection: React.FC = () => {
           </p>
 
           <p className="text-xs sm:text-sm text-[#94a3b8] mt-2 max-w-2xl mx-auto leading-relaxed">
-            La oportunidad ideal para probar las fragancias más deseadas de Arabia y Medio Oriente con una fórmula en aceite puro sin alcohol que dura de 8 a 14 horas continuas.
+            La oportunidad ideal para probar las fragancias más deseadas de Arabia y Medio Oriente con una fórmula en aceite puro Perfume Con Larga Duración.
           </p>
 
           <div className="w-24 h-0.5 bg-gradient-to-r from-transparent via-[#d4af37] to-transparent mx-auto mt-5" />
@@ -432,13 +432,13 @@ export const ArabicPackSection: React.FC = () => {
           </div>
           <div className="p-3.5 rounded-xl bg-[#0c120e] border border-[#1b261e]">
             <Sparkles className="w-5 h-5 text-[#fceda7] mx-auto mb-1.5" />
-            <h5 className="text-xs font-bold text-white">Sin Alcohol</h5>
-            <p className="text-[11px] text-gray-400">Aceite puro concentrado</p>
+            <h5 className="text-xs font-bold text-white">Aceite Puro</h5>
+            <p className="text-[11px] text-gray-400">Fórmula concentrada</p>
           </div>
           <div className="p-3.5 rounded-xl bg-[#0c120e] border border-[#1b261e]">
             <Star className="w-5 h-5 text-[#d4af37] mx-auto mb-1.5" />
-            <h5 className="text-xs font-bold text-white">8 a 14 Horas</h5>
-            <p className="text-[11px] text-gray-400">Duración extrema en piel</p>
+            <h5 className="text-xs font-bold text-white">Larga Duración</h5>
+            <p className="text-[11px] text-gray-400">Perfume con gran fijación</p>
           </div>
           <div className="p-3.5 rounded-xl bg-[#0c120e] border border-[#1b261e]">
             <CheckCircle2 className="w-5 h-5 text-emerald-400 mx-auto mb-1.5" />

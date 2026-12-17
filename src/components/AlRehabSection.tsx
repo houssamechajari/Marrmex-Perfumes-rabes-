@@ -6,7 +6,7 @@ export const AlRehabSection: React.FC = () => {
     {
       icon: Droplet,
       title: 'Aceite Concentrado (Attar)',
-      desc: 'Formulación pura sin alcohol. Su textura en aceite penetra en la piel permitiendo una fijación que perdura de 8 a 14 horas continuas.',
+      desc: 'Fórmula en aceite puro Perfume Con Larga Duración. Su textura concentrada penetra en la piel brindando una fijación intensa y duradera.',
     },
     {
       icon: Compass,

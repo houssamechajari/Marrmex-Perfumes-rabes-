@@ -69,7 +69,7 @@ const MainApp: React.FC = () => {
         {/* Envíos a todo México */}
         <ShippingSection />
 
-        {/* Secciones breves: Oaxaca, Huajuapan de León y Puebla */}
+        {/* Secciones breves: Huajuapan de León, Oaxaca y Puebla */}
         <RegionalSections />
 
         {/* Cómo pago mi pedido */}
